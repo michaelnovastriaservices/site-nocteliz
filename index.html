@@ -212,9 +212,12 @@
 <p style="margin: 0; font-size: 18px; line-height: 1.6">Dites-nous où vous voulez baliser : nous vous répondons avec une préconisation et un devis.</p>
 <p style="margin: 8px 0 0; font-size: 17px; line-height: 1.8; color: #F2EFE8"><a href="mailto:michael@nocteliz.com" style="color: #F2EFE8">michael@nocteliz.com</a><br><a href="tel:+33661992926" style="color: #F2EFE8">+33 6 61 99 29 26</a></p>
 </div>
-<form aria-label="Formulaire de contact" action="[URL_DU_SERVICE_DE_FORMULAIRE]" method="POST" name="contact" data-netlify="true" netlify-honeypot="site_web" style="background: #131A2B; border: 1px solid #2A3248; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<input type="hidden" name="form-name" value="contact">
-<p class="hp"><label>Ne pas remplir : <input name="site_web" tabindex="-1" autocomplete="off"></label></p>
+<form aria-label="Formulaire de contact" action="https://api.web3forms.com/submit" method="POST" name="contact" style="background: #131A2B; border: 1px solid #2A3248; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<input type="hidden" name="access_key" value="a46eec04-32af-4e32-ad1e-8105a95763d5">
+<input type="hidden" name="subject" value="Nouvelle demande depuis nocteliz.com">
+<input type="hidden" name="from_name" value="Site NOCTELIZ">
+<input type="hidden" name="redirect" value="https://www.nocteliz.com/merci.html">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="nom" style="font-size: 15px; color: #F2EFE8; font-weight: 600">Nom et structure</label>
 <input id="nom" name="nom" type="text" required autocomplete="organization" placeholder="Camping des Pins" style="font-size: 16px; padding: 14px 16px; border-radius: 10px; border: 1px solid #3A4460; background: #0A0E1A; color: #F2EFE8">
