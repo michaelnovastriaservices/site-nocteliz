@@ -1,0 +1,67 @@
+NOCTELIZ — Site one page : mise en ligne
+==========================================
+
+CONTENU DU DOSSIER
+  index.html              Page d'accueil (site one page)
+  mentions-legales.html   Mentions légales + politique de confidentialité (RGPD)
+  merci.html              Page affichée après l'envoi du formulaire
+  404.html                Page d'erreur
+  favicon.svg             Icône de l'onglet
+  robots.txt, sitemap.xml Référencement
+  .htaccess               HTTPS, cache, sécurité (hébergeurs Apache : OVH, o2switch, IONOS, Hostinger)
+  assets/                 Logo, image de partage, feuille de style, polices (hébergées localement)
+
+Le site est 100 % statique : aucun PHP, aucune base de données, aucun cookie.
+
+
+1. À COMPLÉTER AVANT LA MISE EN LIGNE
+  Cherchez les crochets [ ] dans les fichiers :
+  - index.html : [URL_DU_SERVICE_DE_FORMULAIRE]
+  - mentions-legales.html : forme juridique, capital, siège, RCS, SIRET, TVA,
+    directeur de publication, hébergeur, service de formulaire, date
+  - Si votre domaine n'est pas www.nocteliz.com : remplacez-le dans index.html
+    (canonical, og:url, og:image, données structurées), robots.txt,
+    sitemap.xml et .htaccess.
+
+
+2. BRANCHER LE FORMULAIRE (choisir une option)
+
+  Option A — Hébergement classique (OVH, o2switch...) : Formspree
+    1. Créez un compte sur formspree.io, puis un formulaire.
+    2. Copiez l'adresse fournie (https://formspree.io/f/xxxxxxx).
+    3. Dans index.html, remplacez [URL_DU_SERVICE_DE_FORMULAIRE] par cette adresse.
+    4. Dans les réglages Formspree, indiquez https://www.nocteliz.com/merci.html
+       comme page de redirection si votre offre le permet.
+
+  Option B — Netlify
+    Remplacez [URL_DU_SERVICE_DE_FORMULAIRE] par /merci.html
+    Netlify détecte le formulaire automatiquement (attribut data-netlify).
+    Les messages arrivent dans Netlify > Forms (notification e-mail à activer).
+
+  Pensez à nommer ce service dans la politique de confidentialité.
+
+
+3. METTRE EN LIGNE
+
+  Option A — Hébergeur avec FTP (OVH, o2switch, IONOS...)
+    1. Connectez-vous en FTP (FileZilla) avec les identifiants de l'hébergeur.
+    2. Envoyez TOUT le contenu du dossier (pas le dossier lui-même) dans le
+       répertoire public : "www" chez OVH, "public_html" chez o2switch.
+    3. Vérifiez que le fichier .htaccess est bien envoyé (fichier caché :
+       activez l'affichage des fichiers cachés dans FileZilla).
+    4. Activez le certificat SSL gratuit (Let's Encrypt) dans l'espace client.
+
+  Option B — Netlify (gratuit pour ce volume)
+    1. app.netlify.com > Add new site > Deploy manually.
+    2. Glissez-déposez le dossier.
+    3. Domain settings : ajoutez votre domaine et suivez les instructions DNS.
+
+  Option C — Cloudflare Pages : même principe (Upload assets).
+
+
+4. APRÈS LA MISE EN LIGNE
+  - Testez le formulaire avec une vraie demande.
+  - Vérifiez l'affichage sur téléphone.
+  - Déclarez le site dans Google Search Console et envoyez sitemap.xml.
+  - Ajoutez de vraies photos de nuit (en indiquant le délai après la tombée
+    de la nuit) dès que vous avez les échantillons.
